@@ -1,0 +1,24 @@
+{
+  "name": "9red_test",
+  "version": "1.0.0",
+  "description": "Тестовое задание: кейсы для оплаты и автотест на Playwright",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/FunnyCookiesurl/9RED_test.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/FunnyCookiesurl/9RED_test/issues"
+  },
+  "homepage": "https://github.com/FunnyCookiesurl/9RED_test#readme",
+  "dependencies": {
+    "@playwright/test": "^1.58.2"
+  }
+}
